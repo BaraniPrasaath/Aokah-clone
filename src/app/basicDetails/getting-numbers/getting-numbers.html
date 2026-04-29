@@ -1,0 +1,76 @@
+<div class="mt-16">
+  <div class="flex flex-col w-full">
+    <div class="text-center mb-8">
+      <h3 class="text-3xl font-medium mb-4">Tell us about your goals</h3>
+      <p class="text-gray-400">
+        Answer a few quick questions to generate your personalized hub shortlist
+      </p>
+    </div>
+
+    <div class="flex flex-col justify-center w-6/12 ml-72">
+      <div class="space-y-4">
+        <div>
+          <div class="flex justify-between">
+            <div class="flex gap-1">
+              <div>
+                <button
+                  (click)="back.emit()"
+                  class="bg-blue-500 text-white text-xs px-4 py-1 rounded-sm"
+                >
+                  Back
+                </button>
+              </div>
+              <div>
+                <h1 class="mb-4 font-semibold text-gray-700">
+                  How many people would be working in each role ?
+                </h1>
+              </div>
+            </div>
+            <div>
+              <button
+                (click)="back.emit()"
+                class="border border-blue-500 text-blue-500 text-xs px-4 py-1 rounded-lg"
+              >
+                + Add Role
+              </button>
+            </div>
+          </div>
+          <input
+            type="text"
+            placeholder="Project Name"
+            class="w-full text-sm border border-gray-300 text-black rounded-xl px-2 py-4"
+          />
+        </div>
+        <div class="flex flex-col gap-2">
+          <div>
+            <h1 class="font-semibold text-gray-700">Selected Roles:</h1>
+          </div>
+          <div class="flex gap-2">
+            <div class="flex justify-between items-center w-fit h-5 bg-blue-700 rounded-xl">
+              <div class="mx-2">
+                <p class="text-xs text-white">Agile Coach</p>
+              </div>
+              <div class="mx-2 text-white"><p class="text-xs">X</p></div>
+            </div>
+            <div class="flex justify-between items-center w-fit h-5 bg-blue-700 rounded-xl">
+              <div class="mx-2">
+                <p class="text-xs text-white">Application Modernization Specialist</p>
+              </div>
+              <div class="mx-2"><p class="text-xs text-white">X</p></div>
+            </div>
+          </div>
+          <div class="border-t mt-4 border-gray-300"></div>
+          <div class="mt-4 flex items-center justify-between">
+            <p class="text-xs text-gray-500">Step 2 of 3</p>
+            <button
+              (click)="next.emit()"
+              class="bg-blue-500 text-white text-xs px-4 py-1 rounded-sm"
+            >
+              Continue
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

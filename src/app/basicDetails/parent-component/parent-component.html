@@ -1,0 +1,39 @@
+<div>
+  <div class="m-6 p-1 w-[96%]">
+    <!-- Header -->
+    <div class="mb-6">
+      <div class="ml-5">
+        <h2 class="text-xl font-medium text-gray-400 mb-3">New Project</h2>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+        <div
+          class="h-full bg-blue-500 rounded-full transition-all duration-400"
+          [style.width]="progressWidth"
+        ></div>
+      </div>
+
+      <!-- Step text -->
+    </div>
+
+    <!-- Step Content -->
+    <div class="bg-white">
+      <div>
+        <app-getting-roles *ngIf="currentStep === 1" (next)="goNext()"> </app-getting-roles>
+      </div>
+      <div>
+        <app-getting-numbers *ngIf="currentStep === 2" (next)="goNext()" (back)="goBack()">
+        </app-getting-numbers>
+      </div>
+      <div>
+        <app-getting-locations
+          *ngIf="currentStep === 3"
+          (back)="goBack()"
+          (submitForm)="submitForm()"
+        >
+        </app-getting-locations>
+      </div>
+    </div>
+  </div>
+</div>
